@@ -95,7 +95,10 @@ Correo 5 - Silvia Cortés: Se pasa a Marcela Reyes el mismo día. La política d
 Correo 10 - Mauricio Duarte: Se pasa a una persona. No da número de pedido, no dice qué compró ni por qué quiere reembolso, y pide que no le escriban. Una respuesta base no puede adivinar el motivo ni prometer un reembolso sin verificar. Una persona debe buscar su historial y decidir cómo cerrar el caso sin insistirle.
 Correo 9 - Lucía Vargas (parcial): La parte de la factura sí se puede contestar con base, pero la parte de la pieza faltante necesita que una persona verifique si se manda solo la bolsa de tornillos o se hace reposición completa.
 
-MI REVISIÓN: LO QUE COMPARE CONTRA LAS POLÍTICAS 
+MI REVISIÓN: LO QUE COMPARE CONTRA LAS POLÍTICAS Y CORREGÍ
+
+Comparé cada respuesta base contra las políticas de envíos, cambios, reembolsos, facturas, cobros y escalamiento.Error concreto que encontré y corregí:
+Mi asistente primero redactó para Daniela (Correo 3) una respuesta que decía: "Claro, te enviamos tu factura". Eso prometía de más e ignoraba la política. Su compra fue el 28 de septiembre y hoy es 19 de octubre, ya pasó el mes de la compra, por lo que ya no se puede emitir. Lo corregí para que la respuesta base de facturación diga claramente que solo se emite durante el mes de compra y que en este caso ya no es posible.También corregí otro error: el primer borrador para Fernanda le pedía que mandara su número completo de tarjeta para verificar el cobro duplicado. Eso está prohibido por la política. Lo cambié a solo usar los últimos 4 dígitos que ella ya dio y la captura que adjuntó, sin pedir nunca datos completos, contraseñas o códigos.
 
 
 
